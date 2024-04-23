@@ -4,15 +4,22 @@
 **Wir haben uns vorerst für Alinas Variante entschieden, da wir nach dem Motto "Keep it simple" gehen. Timons ist also nicht falsch, nur
 komplizierter.**
 
-Erste Version:
+**Erste Version:**
+
 ![](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/blob/main/Aufgaben/Datenbankschema%20erste%20Version.png)
 
-Timons Version: (siehe Excel-Tabelle in Teams für Beispiele)
+**Timons Version:** (siehe Excel-Tabelle in Teams für Beispiele)
+
 ![](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/blob/main/Aufgaben/Datenbankschema%20Timon.png)
 
 
-Alinas Version:
+**Alinas Version:**
+
 ![](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/blob/main/Aufgaben/Datenbankschema%20Umfragesystem_Alina.png)
+
+**Englische Version:**
+
+![324567122-122446c9-60e2-402d-92f3-2074550fb49a](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/73f37189-08ba-4cf9-bc44-88d5e3edec5d)
 
 Überlegung:
 
@@ -45,6 +52,7 @@ dass die nicht ausreichen oder wir gewisse Daten nicht bekommen, kann man immer 
 nicht alles ins kleinste Detail planen, lieber fangen wir einfach Mal an und probieren es aus :-).
 
 **Erklärung:**
+
 + Ein User kann an mehreren Umfragen teilnehmen (1:n)
 + Eine Umfrage kann mehrere Fragen haben (1:n)
 + Eine Frage kann mehrere Antworten haben (1:n)
@@ -62,11 +70,8 @@ nur eine Antwortmöglichkeit gibt.
 Je nach Fragetyp belegen wir dann entsprechende Tabellen. Die Spalten der andern Fragetypen bleiben einfach frei.
 
 So könnte dann eine befüllte Antwort-Tabelle aussehen:
+
 ![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/10c3b781-4587-4031-ab71-e4b946956034)
 
 Zukunftsaussicht: Wenn es einen Login gibt, dann könnte man die User-Tabelle umbauen und eine zusätzliche Spalte "Rolle" hinzufügen. Dort
 unterscheiden wir dann beispielsweise zwischen "Admin" (= Umfrageersteller/Forschender) und "Teilnehmer" (= Umfrageteilnehmer/Proband).
-
-
-**Englische Version:**
-![324567122-122446c9-60e2-402d-92f3-2074550fb49a](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/73f37189-08ba-4cf9-bc44-88d5e3edec5d)
