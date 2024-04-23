@@ -1,4 +1,4 @@
-![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/45249d6b-ab53-4817-9fb1-34553acc46a9)
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/83f31bea-234d-4c6c-9791-191d00921e91)
 
 ---
 Übernommen aus: https://www.atlassian.com/git/glossary#terminology
