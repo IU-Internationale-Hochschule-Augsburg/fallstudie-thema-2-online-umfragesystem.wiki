@@ -21,7 +21,7 @@ komplizierter.**
 
 ![324567122-122446c9-60e2-402d-92f3-2074550fb49a](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/73f37189-08ba-4cf9-bc44-88d5e3edec5d)
 
-Überlegung:
+**Überlegung:**
 
 Ich denke, wir können uns die Tabellen Ergebnis, die Auflösungstabelle und den Freitext aus Timons Version sparen. Das, was die
 Auflösungstabelle macht, machen doch schon die einzelnen Schlüsselpaare, über die die Tabellen verknüpft sind.
@@ -73,5 +73,5 @@ So könnte dann eine befüllte Antwort-Tabelle aussehen:
 
 ![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/10c3b781-4587-4031-ab71-e4b946956034)
 
-Zukunftsaussicht: Wenn es einen Login gibt, dann könnte man die User-Tabelle umbauen und eine zusätzliche Spalte "Rolle" hinzufügen. Dort
+**Zukunftsaussicht:** Wenn es einen Login gibt, dann könnte man die User-Tabelle umbauen und eine zusätzliche Spalte "Rolle" hinzufügen. Dort
 unterscheiden wir dann beispielsweise zwischen "Admin" (= Umfrageersteller/Forschender) und "Teilnehmer" (= Umfrageteilnehmer/Proband).
