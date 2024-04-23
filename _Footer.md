@@ -1,0 +1,1 @@
+https://www.figma.com/file/JQvpJiuFgGTGvvArfanjyX/Minimal-Viable-Product?type=design&node-id=0%3A1&mode=design&t=LTUU7S4y4fdgUG9w-1
