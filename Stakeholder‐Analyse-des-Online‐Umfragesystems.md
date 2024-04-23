@@ -55,6 +55,6 @@
 + Unternehmen & Forschende
 + Forschende & Universitäten/Hochschulen
 
-#### 8. St
+#### 8. Stakeholder Map
 ![](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/blob/main/Aufgaben/Stakeholder%20Map.jpg)
 akeholder Map
