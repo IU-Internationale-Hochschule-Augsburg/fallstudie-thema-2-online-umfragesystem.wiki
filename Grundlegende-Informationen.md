@@ -1,8 +1,8 @@
 ### Farbschema:
 
-![324276772-054a3ab5-0186-445d-9942-c8f09090e8d7](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/030ddc1b-03be-4e18-9999-cad9ea253b3a)
-
-![324276782-5a716f29-3f14-43c1-9b1a-cc1dc3593518](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/24d39676-6e70-4fd5-afd2-a8c0d5f961ba)
+| Variante 1                                                    | Variante 2                                                |
+|---------------------------------------------------------------|-----------------------------------------------------------|
+| ![324276772-054a3ab5-0186-445d-9942-c8f09090e8d7](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/69e702cd-b921-4336-b24c-795d3a0d3de1) | ![324276782-5a716f29-3f14-43c1-9b1a-cc1dc3593518](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/2b9744c6-5195-44a2-a324-305d9bea9b4b) |
 
 ### Design der HTML-Seiten:
 
