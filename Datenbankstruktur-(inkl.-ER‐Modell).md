@@ -68,5 +68,5 @@ Zukunftsaussicht: Wenn es einen Login gibt, dann könnte man die User-Tabelle um
 unterscheiden wir dann beispielsweise zwischen "Admin" (= Umfrageersteller/Forschender) und "Teilnehmer" (= Umfrageteilnehmer/Proband).
 
 
-Englische Version:
+**Englische Version:**
 ![324567122-122446c9-60e2-402d-92f3-2074550fb49a](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/73f37189-08ba-4cf9-bc44-88d5e3edec5d)
