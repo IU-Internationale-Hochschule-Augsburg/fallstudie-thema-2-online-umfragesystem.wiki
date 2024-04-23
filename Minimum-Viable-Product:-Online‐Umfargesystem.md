@@ -38,6 +38,3 @@ Parallel möchten wir dann mit dem Testing anfangen.
 Wir haben uns vorerst für mein Schema entschieden. Timons war nicht falsch, nur komplizierter 💚.
 
 Für unser definiertes Minimum Viable Product (MVP) (siehe .md-Datei im Aufgaben-Ordner auf dem Main-Branch) ist die Datenbankstruktur vorerst hinreichend (siehe Überlegung im Kommentar oben darüber). Wir nehmen vorerst an, dass man das Datenbankschema in Zukunft reengieeren muss.
-
----
-Zurück zur [Startseite](../Home)
