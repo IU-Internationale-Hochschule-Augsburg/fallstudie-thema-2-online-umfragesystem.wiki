@@ -1,1 +1,1 @@
-Alle Wiki-Seiten sind in Zusammenarbeit entstanden ~ Leon Hehl, Timon Siewert und Alina Maier
+Alle Wiki-Seiten sind in Zusammenarbeit entstanden ~ von Leon Hehl, Timon Siewert und Alina Maier
