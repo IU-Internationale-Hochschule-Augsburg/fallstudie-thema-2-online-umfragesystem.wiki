@@ -1,5 +1,3 @@
-### Fazit des Technologietests und Ausführung der Programmcodes
-
 Wir haben bisher einen Technologietest mit Python und Java Spring Boot durchgeführt.
 Beide Sprachen haben wir mit einfachem HTML-Code sowie einer embedded Datenbank wie SQLite3 oder H2 kombiniert.
 
