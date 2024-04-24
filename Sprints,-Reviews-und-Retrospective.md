@@ -1,0 +1,18 @@
+### Retrospective vom 12.04.2024 
+
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/5ff03c2b-0296-4282-8bdc-b3a778823bed)
+
+### Sprint-Planning vom 19.04.2024
++ Datenbankschema weiter entwickeln, erstellen und modellieren (inkl. ER-Modell)
++ Labels für jeden Screen in Github erstellen
++ Requirements als Issues weiter formulieren
++ Meeting mit Team 2
++ Storyboard evaluieren -> Thema Figma
++ Flutter anschauen und ggf. in Spring Boot integrieren
++ Testimplementierung besprechen
++ besseres Verständnis über Infrastruktur und Architektur (inkl. Erstellung einer Grafik)
++ MVP ausarbeiten und als Markdown speichern
++ Loops in Thymeleaf ausprobieren => Bindings nicht ganz so einfach
+
+### Restrospective vom 19.04.2024
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/cb74578d-6533-4b83-8162-b0f23669529f)
