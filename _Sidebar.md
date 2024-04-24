@@ -8,3 +8,6 @@
 * [Infrastruktur und Architektur-Modell](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Infrastruktur-und-Architektur%E2%80%90Modell-(MVC))
 * [Datenbankstruktur](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Datenbankstruktur-(inkl.-ER%E2%80%90Modell))
 * [Minimum Viable Product](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Minimum-Viable-Product:-Online%E2%80%90Umfragesystem)
+
+**Implementierungen**
+* [Technologietest](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Fazit-des-Technologietests-und-Ausf%C3%BChren-des-Programmcodes)
