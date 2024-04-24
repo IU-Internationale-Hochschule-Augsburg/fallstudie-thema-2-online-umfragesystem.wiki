@@ -1,0 +1,12 @@
+**Wiki**
+
+* [Home](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki)
+* [Git Commands](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Git-Commands)
+* [Literaturverzeichnis](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Literaturverzeichnis)
+
+**Struktur und Aufbau des Online-Umfragesystems**
+
+* [Grundlegende Informationen](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Grundlegende-Informationen)
+* [Infrastruktur und Architektur-Modell](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Infrastruktur-und-Architektur%E2%80%90Modell-(MVC))
+* [Datenbankstruktur](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Datenbankstruktur-(inkl.-ER%E2%80%90Modell))
+* [Minimum Viable Product](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Minimum-Viable-Product:-Online%E2%80%90Umfragesystem)
