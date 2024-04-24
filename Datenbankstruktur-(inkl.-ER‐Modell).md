@@ -3,7 +3,7 @@
 **Wir haben uns vorerst für Alinas Variante entschieden, da wir nach dem Motto "Keep it simple" gehen. Timons ist also nicht falsch, nur
 komplizierter.**
 
-## Vorläufige, aktuelle Version des Datenbankschemas
+### Vorläufige, aktuelle Version des Datenbankschemas
 ![Entity-Relationship-Modell-Onlineumfrage(1)](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/d52eb58e-88f7-4df0-9329-ff6912debae3)
 
 --------------------------------------------------------------------------------------------------------------------------------
