@@ -1,6 +1,7 @@
 **Wiki**
 * [Home](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki)
 * [Git Commands](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Git-Commands)
+* [Stakeholder-Analyse](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Stakeholder%E2%80%90Analyse-des-Online%E2%80%90Umfragesystems)
 * [Literaturverzeichnis](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Literaturverzeichnis)
 
 **Struktur und Aufbau des Online-Umfragesystems**
