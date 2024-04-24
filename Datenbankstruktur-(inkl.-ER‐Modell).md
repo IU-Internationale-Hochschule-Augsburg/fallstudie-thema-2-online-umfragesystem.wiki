@@ -5,6 +5,7 @@ komplizierter.**
 
 ## Vorläufige, aktuelle Version des Datenbankschemas
 ![Entity-Relationship-Modell-Onlineumfrage(1)](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/d52eb58e-88f7-4df0-9329-ff6912debae3)
+----------------------------------------------------------------
 
 **Erste Version:**
 
