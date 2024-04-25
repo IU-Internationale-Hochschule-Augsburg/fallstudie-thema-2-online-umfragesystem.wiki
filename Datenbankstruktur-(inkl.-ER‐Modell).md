@@ -10,6 +10,8 @@ Feststellung am 24.04.2024: "USER" scheint in der Datenbank ein reservierter Beg
 
 --------------------------------------------------------------------------------------------------------------------------------
 
+## Überlegungen
+
 **Erste Version:**
 
 ![](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/blob/main/Aufgaben/Datenbankschema%20erste%20Version.png)
