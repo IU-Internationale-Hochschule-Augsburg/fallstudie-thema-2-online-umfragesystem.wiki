@@ -1,3 +1,16 @@
-Welcome to the fallstudie-thema-2-online-umfragesystem wiki!
+**Welcome to the fallstudie-thema-2-online-umfragesystem wiki!**
 
-Hier könnten Infos über das Online-Umfragesystem stehen. Name, Logo?
+
+### Bisher belegte URLs mit unseren Screens:
+
+| URL                                  | Beschreibung des Screens                                           |
+|--------------------------------------|--------------------------------------------------------------------|
+| http://localhost:8080/survey-admin   | Dies ist die aktuelle **Startseite des MVPs**. Die Umfrage-Ansicht |
+| http://localhost:8080/questions-view | Dies ist die Fragen-Ansicht                                        |
+| http://localhost:8080/add-survey     | Dies ist die Umfrage-hinzufügen-Ansicht                            |
+| http://localhost:8080/add-question   | Dies ist die Frage-hinzufügen-Ansicht                              |
+| http://localhost:8080/survey-save    | Über diese URL speichern wir die Daten einer bestehenden Umfrage oder erzeugen eine neue Umfrage |
+| http://localhost:8080/button-question-handler | Über diese URL behandeln wir das Klicken verschiedener Buttons in der Fragen-Ansicht |
+| http://localhost:8080/button-survey-handler | Über diese URL behandeln wir das Klicken verschiedener Buttons in der Umfrage-Ansicht |
+
+Hinweis: Die ersten vier URLs erzeugen eine sichtbare Ansicht, die Handler-URLs und /survey-save sind nur zum Ausführen verschiedener Aktionen.
