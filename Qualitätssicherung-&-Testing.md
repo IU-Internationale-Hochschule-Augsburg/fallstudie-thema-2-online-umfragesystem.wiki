@@ -4,7 +4,7 @@
 
 ### Qualitätssicherung:
 + Pair Programming (haben wir schon gemacht :-))
-+ Anforderungen prüfen (Vollständigkeit, Konkretheit)
++ Anforderungen prüfen (Vollständigkeit, Korrektheit, Konkretheit)
 + Beschreiben der Komponenten (Quality Gate Q4)
 
 ### Testing: parallel zur Implementierung werden Testfälle erstellt
