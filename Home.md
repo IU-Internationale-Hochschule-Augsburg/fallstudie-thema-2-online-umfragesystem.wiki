@@ -1,4 +1,6 @@
-## **Welcome to the fallstudie-thema-2-online-umfragesystem wiki!**
+### **Welcome to...**
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/e2e47afa-c4e6-4d0d-8a18-74298c9bd254)
+-------------------------------------------------------------------------------------------------------------
 
 
 ### Bisher belegte URLs mit unseren Screens:
