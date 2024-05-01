@@ -23,3 +23,28 @@ Hinweis: Die ersten vier URLs erzeugen eine sichtbare Ansicht, die Handler-URLs 
 
 ![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/6bd5c14d-ebec-43e0-86b2-210965c62053)
 
+
+### Übersicht über die Java-Klassen (Backend)
+#### Die Klassen im entity-Ordner repräsentieren die Tabellen unserer Datenbank:
+
+| Java-Klasse | Beschreibung |
+| ------------|--------------|
+| Answer      | Datenbank-Tabelle zum Speichern der Antworten der Umfrage-Teilnehmer. Daher wird auch die User-Id in der Tabelle gespeichert.|
+| Question    | Datenbank-Tabelle zum Speichern der Fragen und Antwortoptionen. Diese Tabelle benötigen wir zum Erzeugen des Fragebogens.|
+| Survey      | Datenbank-Tabelle zum Speichern der Umfragen. |
+| User        | Datenbank-Tabelle zum Verwalten der User. Über eine Rollenvergabe lassen sich Teilnehmer und Umfrage-Ersteller voneinander trennen. |
+
+#### Interfaces im Repository-Ordner
+Die Interfaces im repository-Ordner definieren Operationen zum Abrufen, Speichern, Löschen und Aktualisieren von Daten. Diese Interfaces erben von CrudRepository. Crud steht für Create-Read-Update-Delete Operationen. Für jede Entity gibt es ein solches Interface/Repository.
+
+#### Restliche Java-Klassen:
+
+| Java-Klassen | Beschreibung |
+|--------------|--------------|
+| SurveyAppilcation | Die Application dient als zentrale Einstiegsklasse für eine Spring Boot-Anwendung. Dabei ist die main-Methode die auszuführende Hauptmethode. |
+| SurveyController | Ist eine Klasse, die umfragen-spezifische HTTP-Anfragen entgegennimmt, sie verarbeitet und eine entsprechende HTTP-Antwort zurückgibt. Über Annotationen wie @GetMapping und @PostMapping findet das Routing von HTTP-Requests statt.|
+| QuestionController  | Ist eine Klasse, die fragen-spezifische HTTP-Anfragen entgegennimmt, sie verarbeitet und eine entsprechende HTTP-Antwort zurückgibt. Über Annotationen wie @GetMapping und @PostMapping findet das Routing von HTTP-Requests statt. |
+| QuestionService | Dies ist eine Service-Klasse, die das Löschen von Fragen und das Laden der aktuellen Fragen in der Fragen-Ansicht übernimmt.|
+| SurveyService | Dies ist eine Service-Klasse, die das Löschen von Umfragen übernimmt.|
+
+SurveyView, QuestionView und SurveyForm sind selbsterklärend. Die @Data-Annotation generiert automatisch Getter, Setter, hashCode, equals und toString-Methoden.
