@@ -1,3 +1,7 @@
+
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/c76b0a56-2489-44df-91ae-97ac87057eb1)
+------------------------------------------------------------------
+
 ### Strukturidee:
 
 Letztendlich gibt es zwei voneinander getrennte Anwendungen: der Fragebogen (Probanden-Sicht) und das Admin-Verwaltungstool (Forschenden-Ansicht)
