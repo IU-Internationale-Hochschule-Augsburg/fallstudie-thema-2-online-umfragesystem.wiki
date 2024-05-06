@@ -9,8 +9,9 @@
 
 ### Testing: parallel zur Implementierung werden Testfälle erstellt
 + Statische Testverfahren wie Codeanalyse
-+ JUnit-Tests (Quality Gate Q4)
++ JUnit-Tests (Quality Gate Q4) - eine Quelle: https://spring.io/guides/gs/testing-web
 + Testen durch Außenstehende (inkl. Checkliste, was das Online-Umfragesystem können soll)
 
+=> eine weitere Quelle: https://docs.spring.io/spring-boot/docs/1.5.2.RELEASE/reference/html/boot-features-testing.html
 
 Integrationstests und automatisierte Tests zu aufwendig/gehen zu weit?
