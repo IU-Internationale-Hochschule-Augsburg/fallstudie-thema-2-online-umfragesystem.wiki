@@ -7,11 +7,13 @@
 
 | URL                                  | Beschreibung des Screens                                           |
 |--------------------------------------|--------------------------------------------------------------------|
+| http://localhost:8080/participant-view | Dies ist die (bisher noch) statische Fragebogen-Seite der Umfrageteilnehmer. |
 | http://localhost:8080/survey-admin   | Dies ist die aktuelle **Startseite des MVPs**. Die Umfrage-Ansicht |
 | http://localhost:8080/questions-view | Dies ist die Fragen-Ansicht                                        |
 | http://localhost:8080/add-survey     | Dies ist die Umfrage-hinzufügen-Ansicht                            |
 | http://localhost:8080/add-question   | Dies ist die Frage-hinzufügen-Ansicht                              |
 | http://localhost:8080/h2-console     | Dies ist die grafische Oberfläche für die H2-Datenbank            |
+| http://localhost:8080/question-save  | Über diese URL speichern wir die Daten einer bestehenden Frage oder erzeugen eine neue Frage |
 | http://localhost:8080/survey-save    | Über diese URL speichern wir die Daten einer bestehenden Umfrage oder erzeugen eine neue Umfrage |
 | http://localhost:8080/button-question-handler | Über diese URL behandeln wir das Klicken verschiedener Buttons in der Fragen-Ansicht |
 | http://localhost:8080/button-survey-handler | Über diese URL behandeln wir das Klicken verschiedener Buttons in der Umfrage-Ansicht |
