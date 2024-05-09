@@ -17,6 +17,7 @@
 | http://localhost:8080/survey-save    | Über diese URL speichern wir die Daten einer bestehenden Umfrage oder erzeugen eine neue Umfrage |
 | http://localhost:8080/button-question-handler | Über diese URL behandeln wir das Klicken verschiedener Buttons in der Fragen-Ansicht |
 | http://localhost:8080/button-survey-handler | Über diese URL behandeln wir das Klicken verschiedener Buttons in der Umfrage-Ansicht |
+| http://localhost:8080/error | Dies ist die individualisierte Error-Page |
 
 Hinweis: Die ersten vier URLs erzeugen eine sichtbare Ansicht, die Handler-URLs und /survey-save sind nur zum Ausführen verschiedener Aktionen.
 
