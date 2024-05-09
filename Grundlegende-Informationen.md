@@ -33,6 +33,6 @@ Aktuell verwenden wir eine embedded Datenbank namens H2. Diese lässt sich leich
 + SQLite
 
 #### Konkrete Idee:
-+ Frontend: HMTL mit CSS
++ Frontend: HMTL mit Thymleaf, CSS und JS
 + Backend: Java Spring Boot
 + Datenbank: H2 mit SQL
