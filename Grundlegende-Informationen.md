@@ -18,8 +18,17 @@ Aktuell verwenden wir eine embedded Datenbank namens H2. Diese lässt sich leich
 | ![324276772-054a3ab5-0186-445d-9942-c8f09090e8d7](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/69e702cd-b921-4336-b24c-795d3a0d3de1) | ![324276782-5a716f29-3f14-43c1-9b1a-cc1dc3593518](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/2b9744c6-5195-44a2-a324-305d9bea9b4b) |
 
 ### Design der HTML-Seiten:
+#### Survey-Admin-View:
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/0668232a-5da1-49a8-a0cd-589a415865e9)
+#### Add-Survey-View/Survey-Settings:
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/8275b4c2-79a9-459a-99de-98bf776123e8)
+#### Questions-View:
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/babad8d9-9239-47aa-8122-74d97c460694)
+#### Add-Question-View:
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/9a48bd36-c478-4ca8-a3db-40fad7bfc5dd)
+#### Participant-View:
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/ae85469a-f57e-4234-8383-8e57a57933bf)
 
-![324276755-63ec6d34-f40f-4d52-a310-bccb67cb9d2e](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/ea3db884-b595-40cf-86b0-cb5ed4570bb3)
 
 ### Überlegte und dann tatsächlich gewählte Programmiersprachen
 #### Überlegte Sprachen:
