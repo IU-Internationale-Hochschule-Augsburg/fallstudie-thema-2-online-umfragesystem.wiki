@@ -19,7 +19,7 @@
 | http://localhost:8080/button-survey-handler | Über diese URL behandeln wir das Klicken verschiedener Buttons in der Umfrage-Ansicht |
 | http://localhost:8080/error | Dies ist die individualisierte Error-Page |
 
-Hinweis: Die ersten vier URLs erzeugen eine sichtbare Ansicht, die Handler-URLs und /survey-save sind nur zum Ausführen verschiedener Aktionen.
+Hinweis: Die ersten fünf URLs erzeugen eine sichtbare Ansicht, die Handler-URLs und /survey-save sowie /question-save sind nur zum Ausführen verschiedener Aktionen. /error ist die URL der Error-Page.
 
 ### Anmeldedaten für die H2-Datenbank:
 + Das als URL angeben: jdbc:h2:mem:testdb
@@ -49,7 +49,9 @@ Die Interfaces im repository-Ordner definieren Operationen zum Abrufen, Speicher
 | SurveyAppilcation | Die Application dient als zentrale Einstiegsklasse für eine Spring Boot-Anwendung. Dabei ist die main-Methode die auszuführende Hauptmethode. |
 | SurveyController | Ist eine Klasse, die umfragen-spezifische HTTP-Anfragen entgegennimmt, sie verarbeitet und eine entsprechende HTTP-Antwort zurückgibt. Über Annotationen wie @GetMapping und @PostMapping findet das Routing von HTTP-Requests statt.|
 | QuestionController  | Ist eine Klasse, die fragen-spezifische HTTP-Anfragen entgegennimmt, sie verarbeitet und eine entsprechende HTTP-Antwort zurückgibt. Über Annotationen wie @GetMapping und @PostMapping findet das Routing von HTTP-Requests statt. |
+| ParticipantSurveyController | Ist eine Klasse, die HTTP-Anfragen über den Probanden/Teilnehmer-Screen entgegennimmt, sie verarbeitet und eine entsprechende HTTP-Antwort zurückgibt. Über Annotationen wie @GetMapping und @PostMapping findet das Routing von HTTP-Requests statt. |
+| SurveyErrorController | Über die Klasse wird bei einem auftretenden Fehler eine individualisierte Error-Page geladen. |
 | QuestionService | Dies ist eine Service-Klasse, die das Löschen von Fragen und das Laden der aktuellen Fragen in der Fragen-Ansicht übernimmt.|
 | SurveyService | Dies ist eine Service-Klasse, die das Löschen von Umfragen übernimmt.|
 
-SurveyView, QuestionView und SurveyForm sind selbsterklärend. Die @Data-Annotation generiert automatisch Getter, Setter, hashCode, equals und toString-Methoden.
+SurveyView, QuestionView, SingleQuestionView und SurveyForm sind selbsterklärend. Die @Data-Annotation generiert automatisch Getter, Setter, hashCode, equals und toString-Methoden.
