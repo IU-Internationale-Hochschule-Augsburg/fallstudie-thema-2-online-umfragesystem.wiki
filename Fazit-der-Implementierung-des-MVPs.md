@@ -10,3 +10,19 @@ Ein bedeutender Meilenstein war die Einrichtung von Wiki-Seiten, wodurch wir ber
 Trotz einiger Herausforderungen bei der Implementierung des Frage-hinzufügen-Screens konnten uns keine ernsthaften Hindernisse aufhalten. Wir sind stolz auf unseren bisherigen Fortschritt und haben in den vergangenen Wochen viel dazugelernt. Der Blick auf die ersten Einträge in der Datenbank und das schrittweise Einfließen von Funktionen in den MVP haben uns zusätzlich motiviert.
 
 Als nächste Schritte planen wir, uns mit dem Thema Testing zu befassen, den Frage-hinzufügen Screen fertig zu implementieren und die Ansicht der Fragebögen für die Probanden zu entwickeln. Sobald der MVP halbwegs fertig ist, streben wir an, ihn in den Hauptzweig zu integrieren.
+
+------------------------------------------------------------------------------------------------------------------------------------------
+
+### Stand 12. Mai 2024:
+
+In den vergangenen Tagen haben wir weiterhin intensiv an der Entwicklung unseres Umfrageverwaltungssystems gearbeitet. Timon hat sich hauptsächlich darauf konzentriert, eine zweite Version des Frage-hinzufügen-Screens zu erstellen. Dabei wurde deutlich, dass die Implementierung dieses Screens komplexer ist als ursprünglich angenommen.
+
+Parallel dazu habe ich mich damit beschäftigt, die Klasse SurveyController aufzuräumen, um die Lesbarkeit des Codes zu verbessern. Dies war notwendig, da im Laufe der Entwicklung eine Vielzahl von Methoden hinzugekommen war.
+
+Ein weiterer wichtiger Schritt war die intensive Auseinandersetzung mit dem Thema Testing. Wir haben bereits erste Tests mit Spring Boot und JUnit durchgeführt und evaluieren deren Einsatzmöglichkeiten für unser Projekt. Leon wird sich zukünftig verstärkt diesem Thema widmen, da er im Testing ebreits Erfahrung gesammelt hat.
+
+Zusätzlich haben wir unseren ASCII-Banner als PNG-Datei für die zukünftige Login-Seite erzeugt, erste Einschränkungen und Begrenzungen für das System besprochen und implementiert sowie eine Error-Page erstellt, die sich derzeit in der Review-Phase befindet.
+
+Nachdem Timon den Screen in HTML fertiggestellt hatte, habe ich begonnen, diesen mit dem Backend zu verknüpfen. Dabei ist es mir gelungen, die Attribute questionText, questionType und questionId bereits in die Datenbank zu schreiben. Allerdings stieß ich auf Schwierigkeiten beim Schreiben der Antwortoptionen in die Datenbank. Wir mussten feststellen, dass die Verwendung von th:each in diesem Kontext nur für bereits gefüllte Arrays möglich ist, was zu einer Umstrukturierung unserer Pläne führte.
+
+Als Lösungsidee wird Timon nun einen zusätzlichen Screen entwickeln, über den die Antwortoptionen schrittweise hinzugefügt werden können. Sobald dieser fertig ist, werde ich erneut versuchen, die Antwortoptionen erfolgreich in die Datenbank zu schreiben.
