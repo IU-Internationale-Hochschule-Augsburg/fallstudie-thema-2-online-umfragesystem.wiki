@@ -19,10 +19,15 @@ In den vergangenen Tagen haben wir weiterhin intensiv an der Entwicklung unseres
 
 Parallel dazu habe ich mich damit beschäftigt, die Klasse SurveyController aufzuräumen, um die Lesbarkeit des Codes zu verbessern. Dies war notwendig, da im Laufe der Entwicklung eine Vielzahl von Methoden hinzugekommen war.
 
-Ein weiterer wichtiger Schritt war die intensive Auseinandersetzung mit dem Thema Testing. Wir haben bereits erste Tests mit Spring Boot und JUnit durchgeführt und evaluieren deren Einsatzmöglichkeiten für unser Projekt. Leon wird sich zukünftig verstärkt diesem Thema widmen, da er im Testing ebreits Erfahrung gesammelt hat.
+Ein weiterer wichtiger Schritt war die intensive Auseinandersetzung mit dem Thema Testing. Wir haben bereits erste Tests mit Spring Boot und JUnit durchgeführt und evaluieren deren Einsatzmöglichkeiten für unser Projekt. Leon wird sich zukünftig verstärkt diesem Thema widmen, da er im Testing bereits Erfahrung gesammelt hat.
 
 Zusätzlich haben wir unseren ASCII-Banner als PNG-Datei für die zukünftige Login-Seite erzeugt, erste Einschränkungen und Begrenzungen für das System besprochen und implementiert sowie eine Error-Page erstellt, die sich derzeit in der Review-Phase befindet.
 
 Nachdem Timon den Screen in HTML fertiggestellt hatte, habe ich begonnen, diesen mit dem Backend zu verknüpfen. Dabei ist es mir gelungen, die Attribute questionText, questionType und questionId bereits in die Datenbank zu schreiben. Allerdings stieß ich auf Schwierigkeiten beim Schreiben der Antwortoptionen in die Datenbank. Wir mussten feststellen, dass die Verwendung von th:each in diesem Kontext nur für bereits gefüllte Arrays möglich ist, was zu einer Umstrukturierung unserer Pläne führte.
 
 Als Lösungsidee wird Timon nun einen zusätzlichen Screen entwickeln, über den die Antwortoptionen schrittweise hinzugefügt werden können. Sobald dieser fertig ist, werde ich erneut versuchen, die Antwortoptionen erfolgreich in die Datenbank zu schreiben.
+
+**Timons schöne Lösungsidee:**
+![Timons Lösungsidee](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/4436902f-ec2a-4b35-827d-b8b4ea74a1fc)
+
+Da ich Bedenken habe, dass ich bei Timons Lösungsidee auf genau das gleiche Problem stoßen werde, wird vermutlich zuerst eine einfachere Lösungsidee umgesetzt. Nämlich einfach einen simplen Screen mit der Beschriftung "Antwortoption x" und dann ein Textfeld, in dem eine Antwortoption hineingeschrieben werden kann. Um eine einzelne Antwortoption hinzufügen zu können, muss der Nutzer also auf den "+ Antwort"-Button klicken und in einem extra Screen eine Antwortoption eingeben sowie diese speichern.
