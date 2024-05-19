@@ -9,6 +9,8 @@ komplizierter.**
 
 Feststellung am 24.04.2024: "USER" scheint in der Datenbank ein reservierter Begriff zu sein. Zur Klarstellung wurde die Tabelle in SURVEY_USER umbenannt.
 
+Update am 19.05.2024: Die Tabelle hat ein neues Attribut namens "DESCRIPTION" erhalten. Darüber hinaus hat sich bei den Antwortoptionen etwas geändert. Es gibt jetzt nicht mehr RADIOBUTTON1-10 und CHECKBOX1-10, sondern nur noch ANSWER-OPTIONS1-10.
+
 --------------------------------------------------------------------------------------------------------------------------------
 
 ## Überlegungen
