@@ -4,8 +4,7 @@
 komplizierter.**
 
 ### Vorläufige, aktuelle Version des Datenbankschemas
-![Entity-Relationship-Modell-Onlineumfrage Korrektur](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/11dd0602-44c4-412e-bf03-cd8ea09c37cd)
-
+![Entity-Relationship-Modell-Onlineumfrage Korrektur](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/3e0f2835-c63e-44a7-b4fa-dc19b79fad8e)
 
 Feststellung am 24.04.2024: "USER" scheint in der Datenbank ein reservierter Begriff zu sein. Zur Klarstellung wurde die Tabelle in SURVEY_USER umbenannt.
 
