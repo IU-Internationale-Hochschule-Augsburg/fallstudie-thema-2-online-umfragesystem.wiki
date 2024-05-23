@@ -4,11 +4,14 @@
 komplizierter.**
 
 ### Vorläufige, aktuelle Version des Datenbankschemas
-![Entity-Relationship-Modell-Onlineumfrage Korrektur](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/3e0f2835-c63e-44a7-b4fa-dc19b79fad8e)
+![2024-05-23 Entity-Relationship-Modell-Onlineumfrage](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/2ce88358-5af1-4bca-864b-bf19efa658d2)
+
 
 Feststellung am 24.04.2024: "USER" scheint in der Datenbank ein reservierter Begriff zu sein. Zur Klarstellung wurde die Tabelle in SURVEY_USER umbenannt.
 
 Update am 19.05.2024: Die Tabelle hat ein neues Attribut namens "DESCRIPTION" erhalten. Darüber hinaus hat sich bei den Antwortoptionen etwas geändert. Es gibt jetzt nicht mehr RADIOBUTTON1-10 und CHECKBOX1-10, sondern nur noch ANSWER-OPTIONS1-10.
+
+Update am 23.05.2024: Die Tabelle "ANSWER" wurde entsprechend angepasst.
 
 --------------------------------------------------------------------------------------------------------------------------------
 
