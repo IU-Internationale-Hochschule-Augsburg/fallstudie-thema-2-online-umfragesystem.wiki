@@ -32,6 +32,10 @@ Ein paar Violation-Hinweise waren wirklich sinnvoll wie Hinweise, dass lokale Va
 
 *Daher möchte ich eigene Rules für PMD in XML festlegen.*
 
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/cbf3343f-851d-405d-af6d-b92c7581634c)
+
+Bisher habe ich einer eigenen .xml-Datei (unter: \fallstudie-thema-2-online-umfragesystem\MVP\survey-application\config\pmdRuleset.xml) festgelegt, welche Rules ich nicht haben möchte. Ob wir in Zukunft noch eigene Regeln festlegen, entscheiden wir noch.
+
 ### Code Review Checklist:
 + Functionality: Does the code work as expected?
 + Complexity: Are there any areas where code could be simplified?
