@@ -24,11 +24,13 @@ Beim ersten Run von PMD:
 
 Beim zweiten Run von PMD nach ein paar Changes:
 
-![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/8da08cbc-6939-4fb1-bd2a-9c69c02bfeeb)
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/3592135d-7ee1-459e-bdfe-131ac80d1915)
 
 **Fazit:**
 
-Ein paar Violation-Hinweise waren wirklich sinnvoll wie Hinweise, dass lokale Variablen final sein könnten oder dass der Pfad in SurveyErrorController static sein könnte. Jedoch ist schon bemerkbar, dass PMD ein paar Eigenheiten von Spring Boot nicht kennt. Ein Beispiel hierfür ist der Vorschlag, die Test-Klassen private zu machen. Mache ich diese private, wird der Modifier unterringelt und es kommt die Fehlermeldung, dass dieser Modifier hier nicht erlaubt ist. Auch die leeren Konstruktoren benötigt Spring Boot in den Entities. Diese werden aber mehrfach als Violation aufgeführt. Zu den Violations in Documentation würde ich persönlich sagen: Das ist Geschmackssache. Ich möchte nicht jede Deklaration einer Variable extra kommentieren, denn diese sind selbsterklärend. Die wichtigsten Methoden, die Erklärungsbedarf haben, sind bereits entsprechend kommentiert.
+Ein paar Violation-Hinweise waren wirklich sinnvoll wie Hinweise, dass lokale Variablen final sein könnten oder dass der Pfad in SurveyErrorController static sein könnte. Jedoch ist schon bemerkbar, dass PMD ein paar Eigenheiten von Spring Boot nicht kennt. Ein Beispiel hierfür sind die leeren Konstruktoren, die Spring Boot aber in den Entities benötigt. Diese werden mehrfach als Violation aufgeführt. Zu den Violations in Documentation würde ich persönlich sagen: Das ist Geschmackssache. Ich möchte nicht jede Deklaration einer Variable extra kommentieren, denn diese sind selbsterklärend. Die wichtigsten Methoden, die Erklärungsbedarf haben, sind bereits entsprechend kommentiert.
+
+*Daher möchte ich eigene Rules für PMD in XML festlegen.*
 
 ### Code Review Checklist:
 + Functionality: Does the code work as expected?
