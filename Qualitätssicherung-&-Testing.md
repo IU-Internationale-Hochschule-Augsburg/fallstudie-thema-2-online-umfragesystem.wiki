@@ -17,6 +17,12 @@
 Integrationstests und automatisierte Tests zu aufwendig/gehen zu weit?
 
 
+### Statische Codeanalyse mit PMD:
+Beim ersten Run von PMD:
+![PMD](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/364b4e67-fe36-4453-8e44-b196e67a5fb7)
+
+
+
 ### Code Review Checklist:
 + Functionality: Does the code work as expected?
 + Complexity: Are there any areas where code could be simplified?
