@@ -22,7 +22,13 @@ Beim ersten Run von PMD:
 
 ![PMD](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/364b4e67-fe36-4453-8e44-b196e67a5fb7)
 
+Beim zweiten Run von PMD nach ein paar Changes:
 
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/8da08cbc-6939-4fb1-bd2a-9c69c02bfeeb)
+
+**Fazit:**
+
+Ein paar Violation-Hinweise waren wirklich sinnvoll wie Hinweise, dass lokale Variablen final sein könnten oder dass der Pfad in SurveyErrorController static sein könnte. Jedoch ist schon bemerkbar, dass PMD ein paar Eigenheiten von Spring Boot nicht kennt. Ein Beispiel hierfür ist der Vorschlag, die Test-Klassen private zu machen. Mache ich diese private, wird der Modifier unterringelt und es kommt die Fehlermeldung, dass dieser Modifier hier nicht erlaubt ist. Auch die leeren Konstruktoren benötigt Spring Boot in den Entities. Diese werden aber mehrfach als Violation aufgeführt. Zu den Violations in Documentation würde ich persönlich sagen: Das ist Geschmackssache. Ich möchte nicht jede Deklaration einer Variable extra kommentieren, denn diese sind selbsterklärend. Die wichtigsten Methoden, die Erklärungsbedarf haben, sind bereits entsprechend kommentiert.
 
 ### Code Review Checklist:
 + Functionality: Does the code work as expected?
