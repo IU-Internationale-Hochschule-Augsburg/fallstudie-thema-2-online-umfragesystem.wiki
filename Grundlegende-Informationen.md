@@ -19,16 +19,24 @@ Aktuell verwenden wir eine embedded Datenbank namens H2. Diese lässt sich leich
 
 ### Design der HTML-Seiten:
 #### Survey-Admin-View:
-![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/0668232a-5da1-49a8-a0cd-589a415865e9)
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/6f0d3c87-75ba-41c5-90e1-f13f2dd32fbe)
 #### Add-Survey-View/Survey-Settings:
-![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/8275b4c2-79a9-459a-99de-98bf776123e8)
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/b8dad604-fed5-403e-87ec-08bf72e75689)
 #### Questions-View:
-![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/babad8d9-9239-47aa-8122-74d97c460694)
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/579fa984-efe3-412a-98cc-b8546ebbfc07)
 #### Add-Question-View:
-![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/9a48bd36-c478-4ca8-a3db-40fad7bfc5dd)
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/17cfbb24-68f8-491d-aa3d-8e9cde79b79a)
+#### Error-Page:
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/15cc2a9b-81b4-427d-85de-d545f5d58e2a)
 #### Participant-View:
-![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/ae85469a-f57e-4234-8383-8e57a57933bf)
-
+##### Fragetyp: Open Text Response
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/2e44d80e-556e-4855-9611-df27162d6179)
+##### Fragetyp: Radiobutton
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/50163e9f-ceed-4bd6-98b6-429f989473d2)
+##### Fragetyp: Checkbox
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/806dbad5-178e-4c50-8208-fab399c839e7)
+##### Abschließende Seite
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/821c73c0-e647-4614-a5ad-577f0dd9cbf7)
 
 ### Überlegte und dann tatsächlich gewählte Programmiersprachen
 #### Überlegte Sprachen:
