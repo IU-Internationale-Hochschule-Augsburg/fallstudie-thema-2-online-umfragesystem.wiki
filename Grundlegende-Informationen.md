@@ -20,11 +20,13 @@ Aktuell verwenden wir eine embedded Datenbank namens H2. Diese lässt sich leich
 ### Design der HTML-Seiten:
 #### Survey-Admin-View:
 ![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/6f0d3c87-75ba-41c5-90e1-f13f2dd32fbe)
+#### Link teilen-Pop-Up:
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/358acebd-8d17-4256-9c23-79e95f96388d)
 #### Add-Survey-View/Survey-Settings:
 ![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/b8dad604-fed5-403e-87ec-08bf72e75689)
 #### Questions-View:
 ![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/579fa984-efe3-412a-98cc-b8546ebbfc07)
-#### Add-Question-View:
+#### Add-Question-View/Edit-Question-View:
 ![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/17cfbb24-68f8-491d-aa3d-8e9cde79b79a)
 #### Error-Page:
 ![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/15cc2a9b-81b4-427d-85de-d545f5d58e2a)
