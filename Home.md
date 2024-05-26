@@ -54,4 +54,4 @@ Die Interfaces im repository-Ordner definieren Operationen zum Abrufen, Speicher
 | QuestionService | Dies ist eine Service-Klasse, die das Löschen von Fragen und das Laden der aktuellen Fragen in der Fragen-Ansicht übernimmt.|
 | SurveyService | Dies ist eine Service-Klasse, die das Löschen von Umfragen übernimmt.|
 
-SurveyView, QuestionView, SingleQuestionView und SurveyForm sind selbsterklärend. Die @Data-Annotation generiert automatisch Getter, Setter, hashCode, equals und toString-Methoden.
+SurveyView, QuestionView, SingleQuestionView, QuestionForm, ParticipantSurveyView und SurveyForm sind selbsterklärend. Die @Data-Annotation generiert automatisch Getter, Setter, hashCode, equals und toString-Methoden.
