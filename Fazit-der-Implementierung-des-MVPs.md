@@ -35,7 +35,7 @@ Ich finde die Angabe für die Anzahl der Antwortoptionen ein nettes Feature. Ich
 
 -----------------------------------------------------------------------------------------------------------------
 
-### Stand 31. Mai 2024
+### Stand 31. Mai 2024:
 
 *Abschluss des 3. Sprints und Beginn des 4. Sprints*
 
