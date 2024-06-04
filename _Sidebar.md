@@ -21,3 +21,4 @@
 
 **Sprints, Reviews & Retrospective**
 * [Sprints, Reviews & Retrospectives](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Sprints,-Reviews-und-Retrospective)
+* [Meetings](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Meetings)
