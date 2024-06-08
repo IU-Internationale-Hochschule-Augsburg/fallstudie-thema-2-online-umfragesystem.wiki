@@ -12,7 +12,7 @@
 | http://localhost:8080/questions-view | Dies ist die Fragen-Ansicht                                        |
 | http://localhost:8080/add-survey     | Dies ist die Umfrage-hinzufügen-Ansicht                            |
 | http://localhost:8080/add-question   | Dies ist die Frage-hinzufügen-Ansicht                              |
-| http://localhost:8080/h2-console     | Dies ist die grafische Oberfläche für die H2-Datenbank            |
+| http://localhost:8080/h2-console     | **VORSICHT, das ist eine alte URL**: Dies ist die grafische Oberfläche für die H2-Datenbank            |
 | http://localhost:8080/question-save  | Über diese URL speichern wir die Daten einer bestehenden Frage oder erzeugen eine neue Frage |
 | http://localhost:8080/survey-save    | Über diese URL speichern wir die Daten einer bestehenden Umfrage oder erzeugen eine neue Umfrage |
 | http://localhost:8080/button-question-handler | Über diese URL behandeln wir das Klicken verschiedener Buttons in der Fragen-Ansicht |
@@ -61,8 +61,10 @@ Die Interfaces im repository-Ordner definieren Operationen zum Abrufen, Speicher
 | SurveyController | Ist eine Klasse, die umfragen-spezifische HTTP-Anfragen entgegennimmt, sie verarbeitet und eine entsprechende HTTP-Antwort zurückgibt. Über Annotationen wie @GetMapping und @PostMapping findet das Routing von HTTP-Requests statt.|
 | QuestionController  | Ist eine Klasse, die fragen-spezifische HTTP-Anfragen entgegennimmt, sie verarbeitet und eine entsprechende HTTP-Antwort zurückgibt. Über Annotationen wie @GetMapping und @PostMapping findet das Routing von HTTP-Requests statt. |
 | ParticipantSurveyController | Ist eine Klasse, die HTTP-Anfragen über den Probanden/Teilnehmer-Screen entgegennimmt, sie verarbeitet und eine entsprechende HTTP-Antwort zurückgibt. Über Annotationen wie @GetMapping und @PostMapping findet das Routing von HTTP-Requests statt. |
+| AnswerMapper | Mapper, welcher DTO-Objekte zur Verfügung stellt, um die Antworten abhängig vom questionType korrekt zu speichern. |
 | SurveyErrorController | Über die Klasse wird bei einem auftretenden Fehler eine individualisierte Error-Page geladen. |
 | QuestionService | Dies ist eine Service-Klasse, die das Löschen von Fragen und das Laden der aktuellen Fragen in der Fragen-Ansicht übernimmt.|
 | SurveyService | Dies ist eine Service-Klasse, die das Löschen von Umfragen übernimmt.|
+| JasyptConfig |  Dies ist eine Konfifurationsklasse für die Encryption mit Jasypt.|
 
 SurveyView, QuestionView, SingleQuestionView, QuestionForm, ParticipantSurveyView und SurveyForm sind selbsterklärend. Die @Data-Annotation generiert automatisch Getter, Setter, hashCode, equals und toString-Methoden.
