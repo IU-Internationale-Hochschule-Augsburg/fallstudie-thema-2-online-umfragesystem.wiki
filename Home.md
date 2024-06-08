@@ -61,10 +61,10 @@ Die Interfaces im repository-Ordner definieren Operationen zum Abrufen, Speicher
 | SurveyController | Ist eine Klasse, die umfragen-spezifische HTTP-Anfragen entgegennimmt, sie verarbeitet und eine entsprechende HTTP-Antwort zurückgibt. Über Annotationen wie @GetMapping und @PostMapping findet das Routing von HTTP-Requests statt.|
 | QuestionController  | Ist eine Klasse, die fragen-spezifische HTTP-Anfragen entgegennimmt, sie verarbeitet und eine entsprechende HTTP-Antwort zurückgibt. Über Annotationen wie @GetMapping und @PostMapping findet das Routing von HTTP-Requests statt. |
 | ParticipantSurveyController | Ist eine Klasse, die HTTP-Anfragen über den Probanden/Teilnehmer-Screen entgegennimmt, sie verarbeitet und eine entsprechende HTTP-Antwort zurückgibt. Über Annotationen wie @GetMapping und @PostMapping findet das Routing von HTTP-Requests statt. |
-| AnswerMapper | Mapper, welcher DTO-Objekte zur Verfügung stellt, um die Antworten abhängig vom questionType korrekt zu speichern. |
+| AnswerMapper | Mapper, welcher die Eingaben aus der Benutzeroberfläche auf die Datenbank-Entität mappt. |
 | SurveyErrorController | Über die Klasse wird bei einem auftretenden Fehler eine individualisierte Error-Page geladen. |
 | QuestionService | Dies ist eine Service-Klasse, die das Löschen von Fragen und das Laden der aktuellen Fragen in der Fragen-Ansicht übernimmt.|
 | SurveyService | Dies ist eine Service-Klasse, die das Löschen von Umfragen übernimmt.|
-| JasyptConfig |  Dies ist eine Konfifurationsklasse für die Encryption mit Jasypt.|
+| JasyptConfig |  Dies ist eine Konfigurationsklasse für die Encryption mit Jasypt.|
 
 SurveyView, QuestionView, SingleQuestionView, QuestionForm, ParticipantSurveyView und SurveyForm sind selbsterklärend. Die @Data-Annotation generiert automatisch Getter, Setter, hashCode, equals und toString-Methoden.
