@@ -28,6 +28,17 @@ Hinweis: Die ersten fünf URLs erzeugen eine sichtbare Ansicht, die Handler-URLs
 
 ![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/6bd5c14d-ebec-43e0-86b2-210965c62053)
 
+### Anmeldedaten für die PostgreSQL-Datenbank:
+_Benutzername und Passwort haben alle Teammitglieder aus Team 1 und 2 per Mail erhalten. (Stand: 08. Juni 2024)_
+
+#### Driver-Class und JDBC URL sind in folgendem Screenshot zu finden:
+
+url: jdbc:postgresql://survey-master-pg-survey-master.e.aivencloud.com:25901/defaultdb?currentSchema=public
+
+Driver-Class-Name: org.postgresql.Driver
+
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/79426bec-4d3d-4e44-b459-885127541027)
+
 
 ### Übersicht über die Java-Klassen (Backend)
 #### Die Klassen im entity-Ordner repräsentieren die Tabellen unserer Datenbank:
