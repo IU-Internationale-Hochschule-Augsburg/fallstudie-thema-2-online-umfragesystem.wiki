@@ -1,6 +1,6 @@
 ### Resources
 
-Agarwal, C. (2021). How to encrypt secrets in a Spring boot application?. https://medium.com/javarevisited/how-to-encrypt-secrets-in-an-spring-boot-application-57a60c8abaa7.
+Agarwal, C. (2021). How to encrypt secrets in a Spring boot application?. https://medium.com/javarevisited/how-to-encrypt-secrets-in-an-spring-boot-application-57a60c8abaa7. 
 
 Baeldung (2024). Iteration in Thymeleaf. https://www.baeldung.com/thymeleaf-iteration.
 
