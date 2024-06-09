@@ -28,7 +28,7 @@
 ![Checkout](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/6807abef-37b2-4753-bd52-a8894f3cc56e)
 
 #### Gradle einrichten:
-+ Nun das Projekt noch einmal schließen und auf einer tieferen Eben öffnen: unter **fallstudie-thema-2-online-umfragesystem => MVP => survey-application** (Oft erscheint da auch noch ein schwarzes Code-Symbol)
++ Nun das Projekt noch einmal schließen und auf einer tieferen Ebene öffnen: **fallstudie-thema-2-online-umfragesystem => MVP => survey-application** (Oft erscheint da auch noch ein schwarzes Code-Symbol)
 
 ![tiefere Ordner-Ebene](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/e7a70849-721d-4a37-960b-d3afce138832)
 
