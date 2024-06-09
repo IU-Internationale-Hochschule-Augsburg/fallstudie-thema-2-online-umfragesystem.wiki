@@ -23,7 +23,7 @@
 ![Ordner-Ebene](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/7de04868-8031-4488-8043-2d4b98abe25f)
 
 + In IntelliJ wird man dann gefragt, ob man dem Projekt vertrauen kann; dort dann auf **Trust Project** klicken
-+ Nun unten rechts (in der alten Version) und oben links in der neueren Version auf das Git-Symbol klicken und den entsprechenden Branch (normalerweise main, bei mir aktuell create-cloud-database) mit einem Klick auf den Branch und dann auf **Checkout** auschecken
++ Nun unten rechts (in der alten Version) und oben links (in der neueren Version) auf das Git-Symbol klicken und den entsprechenden Branch (normalerweise main, bei mir aktuell create-cloud-database) mit einem Klick auf den Branch und dann auf **Checkout** auschecken
 
 ![Checkout](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/6807abef-37b2-4753-bd52-a8894f3cc56e)
 
