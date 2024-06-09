@@ -55,10 +55,11 @@
 
 
 #### Eigene Encryption durchführen:
+Beschreibung folgt morgen (11.06.2024)
 
 
 #### Datenbank in die IDE einbinden:
-+ Rechts an seitlichen Rand in IntelliJ auf das Database-Symbol klicken
++ Rechts am seitlichen Rand in IntelliJ auf das Database-Symbol klicken
 + Dann über einen Klick auf das **+-Symbol => Data Source => PostgreSQL** eine neue Data Source anlegen
 + Daraufhin bitte einige Angaben zur Datenbank und den entsprechenden Anmeldedaten tätigen:
 
