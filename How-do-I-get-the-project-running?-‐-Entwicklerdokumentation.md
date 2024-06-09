@@ -49,7 +49,7 @@
 
 ![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/6ea6c30a-8152-41dc-8011-937488cd8d37)
 
-Also noch einmal Java 17 auswählen, **-cp survey-application.main** auswählen und noch folgenden Pfad für die ausführbare Klasse angeben: **com.surveymaster.SurveyApplication**
++ Also noch einmal Java 17 auswählen, **-cp survey-application.main** auswählen und noch folgenden Pfad für die ausführbare Klasse angeben: **com.surveymaster.SurveyApplication**
 
 + Dann die Eingaben speichern und die Run Configurations wieder schließen
 
