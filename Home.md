@@ -33,9 +33,12 @@ _Benutzername und Passwort haben alle Teammitglieder aus Team 1 und 2 per Mail e
 
 #### Driver-Class und JDBC URL sind in folgendem Screenshot zu finden:
 
-url: jdbc:postgresql://survey-master-pg-survey-master.e.aivencloud.com:25901/defaultdb?currentSchema=public
-
-Driver-Class-Name: org.postgresql.Driver
++ url: jdbc:postgresql://survey-master-pg-survey-master.e.aivencloud.com:25901/defaultdb?currentSchema=public
++ Driver-Class-Name: org.postgresql.Driver
++ Host: survey-master-pg-survey-master.e.aivencloud.com
++ Port: 25901
++ Database: defaultdb
++ Schema-Name: public
 
 ![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/79426bec-4d3d-4e44-b459-885127541027)
 
