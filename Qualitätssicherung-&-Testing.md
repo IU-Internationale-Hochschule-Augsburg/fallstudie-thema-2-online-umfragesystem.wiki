@@ -16,6 +16,13 @@
 
 Integrationstests und automatisierte Tests zu aufwendig/gehen zu weit?
 
+### Testen unter Linux (Manjaro):
+Ich war positiv überrascht, unser Projekt lässt sich eigentlich zügig einrichten. Gradle lief super, die Encryption hat auch zügig funktioniert und auch die Datenbank ließ sich in intelliJ einfach integrieren. Das einzige, was mir beim Testen aufgefallen ist, ist die Position der "Fragen"-Übersicht im QuestionView:
+
+![Screenshot 2024-06-09 at 23-29-24 Fragebogenansicht](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/d81a63a0-8d91-46bb-91af-90d0a3863846)
+
+Ich persönlich kann damit leben. Wenn wir es zeitlich noch schaffen, können wir uns das nochmal anschauen.
+
 
 ### Statische Codeanalyse mit PMD:
 Beim ersten Run von PMD:
