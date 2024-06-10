@@ -37,7 +37,7 @@ _Benutzername und Passwort haben alle Teammitglieder aus Team 1 und 2 per Mail e
 + Driver-Class-Name: org.postgresql.Driver
 + Host: survey-master-pg-survey-master.e.aivencloud.com
 + Port: 25901
-+ Database: defaultdb
++ Database-Name: defaultdb
 + Schema-Name: public
 
 ![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/79426bec-4d3d-4e44-b459-885127541027)
