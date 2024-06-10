@@ -15,6 +15,8 @@
 + Dort dann den Command **"git clone [github-Link]"** ausführen
 + Das Projekt sollte nun erfolgreich geklont sein
 
+--------------------------------------------------------------------------------------------------------------
+
 #### Projekt auschecken:
 + Zuerst die IDE öffnen. Bei mir ist es standardmäßig IntelliJ
 + Nun auf **Open Project** klicken und den Ordner heraussuchen, in den man das Projekt geklont hat 
@@ -26,6 +28,8 @@
 + Nun unten rechts (in der alten Version) und oben links (in der neueren Version) auf das Git-Symbol klicken und den entsprechenden Branch (normalerweise main, bei mir aktuell create-cloud-database) mit einem Klick auf den Branch und dann auf **Checkout** auschecken
 
 ![Checkout](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/6807abef-37b2-4753-bd52-a8894f3cc56e)
+
+---------------------------------------------------------------------------------------------------------
 
 #### Gradle einrichten:
 + Nun das Projekt noch einmal schließen und auf einer tieferen Ebene öffnen: **fallstudie-thema-2-online-umfragesystem => MVP => survey-application** (Oft erscheint da auch noch ein schwarzes Code-Symbol)
@@ -53,6 +57,7 @@
 
 + Dann die Eingaben speichern und die Run Configurations wieder schließen
 
+-------------------------------------------------------------------------------------------------------------
 
 #### Eigene Encryption mit Jasypt durchführen:
 + Zuerst muss das jasypt.jar file online unter folgendem Link heruntergeladen werden: https://mvnrepository.com/artifact/org.jasypt/jasypt/1.9.3
@@ -80,6 +85,7 @@ Obidiagha, S. (2020). Data Encryption on Spring Boot application.properties file
 
 Techie, J. (2021). Spring Boot Password Encryption using Jasypt. https://medium.com/@javatechie/spring-boot-password-encryption-using-jasypt-e92eed7343ab.
 
+------------------------------------------------------------------------------------------------------
 
 #### Datenbank in die IDE einbinden:
 + Rechts am seitlichen Rand in IntelliJ auf das Database-Symbol klicken
@@ -93,5 +99,3 @@ Techie, J. (2021). Spring Boot Password Encryption using Jasypt. https://medium.
 
 + Nun ggf. noch fehlende Driver installieren, wenn IntelliJ das mit einem **Download missing driver files** anbietet
 + Dann auf **Test Connection** klicken. Wenn dies erfolgreich war, dann auf **Apply** oder **OK** klicken und die Datenbank ist fertig eingebunden
-
-
