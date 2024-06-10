@@ -2,7 +2,7 @@
 + Klonen des Projekts
 + Projekt auschecken
 + Gradle einrichten
-+ Eigene Encryption durchführen
++ Eigene Encryption mit Jasypt durchführen
 + Datenbank in die IDE einbinden
 
 -----------------------------------------------------------------------------------------------------
@@ -54,8 +54,31 @@
 + Dann die Eingaben speichern und die Run Configurations wieder schließen
 
 
-#### Eigene Encryption durchführen:
-Beschreibung folgt morgen (11.06.2024)
+#### Eigene Encryption mit Jasypt durchführen:
++ Zuerst muss das jasypt.jar file online unter folgendem Link heruntergeladen werden: https://mvnrepository.com/artifact/org.jasypt/jasypt/1.9.3
++ Ist die Webseite aufgerufen, so klickt an dann unter **Files** auf **jar**:
+
+![jar file](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/b873cd4d-96ad-4d68-a34a-bc9921714d13)
+
++ Nun geht man mit dem Command **cd [Downloads]** in der Kommandozeile in den Ordner, wo man das .jar-file gespeichert hat (Bei mir ist es Downloads)
++ Dann führt man einen weiteren Command wie folgt aus: **java -cp jasypt-1.9.3.jar org.jasypt.intf.cli.JasyptPBEStringEncryptionCLI "input=[plain password/data to be encrypted]" "password=[secret key used in encrypting data]" "algorithm=PBEWITHHMACSHA512ANDAES_256" "ivGeneratorClassName=org.jasypt.iv.RandomIvGenerator"**
++ Das sollte dann der Output sein:
+
+![Output jasypt](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/bc3103c5-3b96-4331-aedb-0065de70466e)
+
++ Der langen Schlüssel unter **OUTPUT** muss dann kopiert werden und mit einem ENC() in die Datei application.yaml eingefügt werden. Dabei muss der bisherige Schlüssel herausgenommen werden, denn dieser ist nur für mich:
+
+![Pfad](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/b16ee2ca-5116-46f5-8f59-b90cd3612942)
+
+![ENC](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/00203239-ec81-412f-a494-1d322dba11ab)
+
+#### Zwei verschiedene Möglichkeiten, das zweite, festgelegte Passwort ebenfalls nicht zu veröffentlichen:
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/a3eab316-8aec-48e7-a65a-3b9e4736921b)
+
+#### Sources für die Encryption:
+Obidiagha, S. (2020). Data Encryption on Spring Boot application.properties file. https://stanleyobi.medium.com/data-encryption-on-spring-boot-application-properties-file-bf6ecb644bfe.
+
+Techie, J. (2021). Spring Boot Password Encryption using Jasypt. https://medium.com/@javatechie/spring-boot-password-encryption-using-jasypt-e92eed7343ab.
 
 
 #### Datenbank in die IDE einbinden:
@@ -69,6 +92,6 @@ Beschreibung folgt morgen (11.06.2024)
 Diese sind auch hier zu finden: https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki
 
 + Nun ggf. noch fehlende Driver installieren, wenn IntelliJ das mit einem **Download missing driver files** anbietet
-+ Dann auf '**Test Connection** klicken. Wenn dies erfolgreich war, dann auf **Apply** oder **OK** klicken und die Datenbank ist fertig eingebunden
++ Dann auf **Test Connection** klicken. Wenn dies erfolgreich war, dann auf **Apply** oder **OK** klicken und die Datenbank ist fertig eingebunden
 
 
