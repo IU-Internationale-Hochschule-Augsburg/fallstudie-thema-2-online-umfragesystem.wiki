@@ -87,12 +87,9 @@ Techie, J. (2021). Spring Boot Password Encryption using Jasypt. https://medium.
 
 ![Data Source](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/292eda08-97d0-4ee7-815e-a0057c82c076)
 
-+ Daraufhin bitte einige Angaben zur Datenbank und den entsprechenden Anmeldedaten tätigen:
++ Daraufhin bitte einige Angaben zur Datenbank und den entsprechenden Anmeldedaten tätigen. Diese sind auch hier zu finden: https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki
 
 ![Data Source Eingaben](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/55492191-1f4e-4ff9-b082-3526b2f021f7)
-
-
-Diese sind auch hier zu finden: https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki
 
 + Nun ggf. noch fehlende Driver installieren, wenn IntelliJ das mit einem **Download missing driver files** anbietet
 + Dann auf **Test Connection** klicken. Wenn dies erfolgreich war, dann auf **Apply** oder **OK** klicken und die Datenbank ist fertig eingebunden
