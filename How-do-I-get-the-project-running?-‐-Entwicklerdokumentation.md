@@ -84,6 +84,9 @@ Techie, J. (2021). Spring Boot Password Encryption using Jasypt. https://medium.
 #### Datenbank in die IDE einbinden:
 + Rechts am seitlichen Rand in IntelliJ auf das Database-Symbol klicken
 + Dann über einen Klick auf das **+-Symbol => Data Source => PostgreSQL** eine neue Data Source anlegen
+
+![Data Source](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/292eda08-97d0-4ee7-815e-a0057c82c076)
+
 + Daraufhin bitte einige Angaben zur Datenbank und den entsprechenden Anmeldedaten tätigen:
 
 ![Data Source Eingaben](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/55492191-1f4e-4ff9-b082-3526b2f021f7)
