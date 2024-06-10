@@ -11,7 +11,7 @@
 + Zuerst die URL in HTTPS im github-Repository kopieren
 
 ![HTTPS Link](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/d4e32d89-a7b8-4fad-9fec-be5271d2ddd5)
-+ Daraufhin ggf. noch einen neuen Ordner erstellen und im Terminal in den entsprechenden Ordner gehen, wo das Projekt dann schlussendlich liegen soll
++ Daraufhin ggf. noch einen neuen Ordner erstellen und im Terminal mit **cd [Ordner]** in den entsprechenden Ordner gehen, wo das Projekt dann schlussendlich liegen soll
 + Dort dann den Command **"git clone [github-Link]"** ausführen
 + Das Projekt sollte nun erfolgreich geklont sein
 
