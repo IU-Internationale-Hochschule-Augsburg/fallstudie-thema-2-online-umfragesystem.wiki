@@ -73,7 +73,7 @@
 ![ENC](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/00203239-ec81-412f-a494-1d322dba11ab)
 
 #### Zwei verschiedene Möglichkeiten, das zweite, festgelegte Passwort ebenfalls nicht zu veröffentlichen:
-![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/a3eab316-8aec-48e7-a65a-3b9e4736921b)
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/0292a2d6-5169-43e5-b1d9-a86234aa9b41)
 
 #### Sources für die Encryption:
 Obidiagha, S. (2020). Data Encryption on Spring Boot application.properties file. https://stanleyobi.medium.com/data-encryption-on-spring-boot-application-properties-file-bf6ecb644bfe.
