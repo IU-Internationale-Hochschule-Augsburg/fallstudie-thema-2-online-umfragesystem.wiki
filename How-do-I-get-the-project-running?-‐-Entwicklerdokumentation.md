@@ -41,7 +41,7 @@
 
 ![Run Config](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/36a9ce91-072e-420a-a9f8-4e61e363f0ed)
 
-+ ...und über das +-Symbol ein neue Run Configuration für Spring Boot hinzufügen:
++ ...und über das +-Symbol eine neue Run Configuration für Spring Boot hinzufügen:
 
 ![Spring Boot Run Config](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/97fa28da-1567-4e53-8194-44a2be830740)
 
@@ -66,7 +66,7 @@
 
 ![Output jasypt](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/bc3103c5-3b96-4331-aedb-0065de70466e)
 
-+ Der langen Schlüssel unter **OUTPUT** muss dann kopiert werden und mit einem ENC() in die Datei application.yaml eingefügt werden. Dabei muss der bisherige Schlüssel herausgenommen werden, denn dieser ist nur für mich:
++ Der lange Schlüssel unter **OUTPUT** muss dann kopiert werden und mit einem ENC() in die Datei application.yaml eingefügt werden. Dabei muss der bisherige Schlüssel herausgenommen werden, denn dieser ist nur für mich:
 
 ![Pfad](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/b16ee2ca-5116-46f5-8f59-b90cd3612942)
 
