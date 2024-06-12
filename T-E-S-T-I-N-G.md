@@ -64,3 +64,6 @@ Die Komponententests werden typischerweise automatisiert und in einen Continuous
 Nach jeder Codeänderung werden alle Tests automatisch ausgeführt (Regressionstests). 
 
 Für diese Fallstudie ist das automatisierte Testen jedoch zu aufwendig, stattdessen werden die einzelnen Komponenten händisch getestet.
+
+
+
