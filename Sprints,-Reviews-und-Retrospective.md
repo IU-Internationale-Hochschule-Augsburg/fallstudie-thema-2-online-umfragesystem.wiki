@@ -26,3 +26,7 @@
 ### Retrospective vom 07.06.2024
 ![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/29a61066-41be-4fe4-8775-f2a9f404a153)
 
+### Retrospective vom 14.06.2024
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/e5400f8e-0c83-4039-a0ba-e8de84d64583)
+
+
