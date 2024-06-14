@@ -33,7 +33,8 @@ _Benutzername und Passwort haben alle Teammitglieder aus Team 1 und 2 per Mail e
 
 #### Driver-Class und JDBC URL sind in folgendem Screenshot zu finden:
 
-+ url: jdbc:postgresql://survey-master-pg-survey-master.e.aivencloud.com:25901/defaultdb?currentSchema=public
++ datasource url (.yaml-Datei): jdbc:postgresql://survey-master-pg-survey-master.e.aivencloud.com:25901/defaultdb?currentSchema=public
++ url: jdbc:postgresql://survey-master-pg-survey-master.e.aivencloud.com:25901/defaultdb
 + Driver-Class-Name: org.postgresql.Driver
 + Host: survey-master-pg-survey-master.e.aivencloud.com
 + Port: 25901
