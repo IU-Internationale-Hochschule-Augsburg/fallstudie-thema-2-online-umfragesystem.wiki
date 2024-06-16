@@ -31,7 +31,7 @@
 
 ---------------------------------------------------------------------------------------------------------
 
-#### Gradle einrichten:
+#### Gradle einrichten: _ggf. muss man ab und an Gradle neu laden/aktualisieren_
 + Nun das Projekt noch einmal schließen und auf einer tieferen Ebene öffnen: **fallstudie-thema-2-online-umfragesystem => MVP => survey-application** (Oft erscheint da auch noch ein schwarzes Code-Symbol)
 
 ![tiefere Ordner-Ebene](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/e7a70849-721d-4a37-960b-d3afce138832)
@@ -59,7 +59,7 @@
 
 -------------------------------------------------------------------------------------------------------------
 
-#### Eigene Encryption mit Jasypt durchführen:
+#### Eigene Encryption mit Jasypt durchführen: _Die eckigen Klammern "[ ]" müssen ebenfalls mit gelöscht/ausgetauscht werden_
 + Zuerst muss das jasypt.jar file online unter folgendem Link heruntergeladen werden: https://mvnrepository.com/artifact/org.jasypt/jasypt/1.9.3
 + Ist die Webseite aufgerufen, so klickt an dann unter **Files** auf **jar**:
 
@@ -79,6 +79,9 @@
 
 #### Zwei verschiedene Möglichkeiten, das zweite, festgelegte Passwort ebenfalls nicht zu veröffentlichen:
 ![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/0292a2d6-5169-43e5-b1d9-a86234aa9b41)
+
+Zum Kopieren der Commands:
++ -Djasypt.encryptor.password=[festgelegtes Passwort aus der Kommandozeile]
 
 #### Sources für die Encryption:
 Obidiagha, S. (2020). Data Encryption on Spring Boot application.properties file. https://stanleyobi.medium.com/data-encryption-on-spring-boot-application-properties-file-bf6ecb644bfe.
