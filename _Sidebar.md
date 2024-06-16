@@ -1,6 +1,7 @@
 **Wiki**
 * [Home](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki)
 * [How do I get the project running?](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/How-do-I-get-the-project-running%3F-%E2%80%90-Entwicklerdokumentation)
+* [Definition of Done](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Definition-of-Done)
 * [Git Commands](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Git-Commands)
 * [Erläuterungen der Projects-Ansicht](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Projects%E2%80%90Ansicht)
 * [Stakeholder-Analyse](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Stakeholder%E2%80%90Analyse-des-Online%E2%80%90Umfragesystems)
