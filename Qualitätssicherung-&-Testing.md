@@ -43,6 +43,15 @@ Ein paar Violation-Hinweise waren wirklich sinnvoll wie Hinweise, dass lokale Va
 
 Bisher habe ich einer eigenen .xml-Datei (unter: \fallstudie-thema-2-online-umfragesystem\MVP\survey-application\config\pmdRuleset.xml) festgelegt, welche Rules ich nicht haben möchte. Ob wir in Zukunft noch eigene Regeln festlegen, entscheiden wir noch.
 
+### Testen von SQL Injections
+SQL Queries wie **DROP TABLE survey;** oder **TRUNCATE TABLE question;** sind beliebte Eingaben, um Sicherheitslücken einer Datenbank auszunutzen. Mit dem DROP TABLE Command kann eine Tabelle einer Datenbank gelöscht werden und mit TRUNCATE TABLE werden Inhalte aus einer Tabelle gelöscht.
+
+Die Gefahr für SQL Injections besteht dann, wenn man SQL Queries selbst im Code zusammenbaut. Dadurch, dass wir das nicht selbst machen, sondern mithilfe von JPA und Hibernate bin ich von vornherein nicht davon ausgegangen, dass wir Opfer einer solchen SQL Injection werden können. Dennoch habe ich es getestet:
+
+![grafik](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/e2779c11-f08d-4190-a68a-1ec223691aed)
+
+Ich lag richtig. Die eingegebenen SQL Queries werden so wie erwartet als String in der Datenbank gespeichert.
+
 ### Code Review Checklist:
 + Functionality: Does the code work as expected?
 + Complexity: Are there any areas where code could be simplified?
