@@ -10,6 +10,7 @@
 | http://localhost:8080/participant-view | Dies ist die (bisher noch) statische Fragebogen-Seite der Umfrageteilnehmer. |
 | http://localhost:8080/login | Dies ist die Login-Page. Die aktuelle **Startseite des MVPs**. Über diesen Screen loggt sich ein bestehender Nutzer ein |
 | http://localhost:8080/register | Dies ist die Registrieren-Page. Dort legt ein Nutzer einen neuen User an |
+| http://localhost:8080/logout | Dies ist die URL für das Ausloggen des Users. Diese wird aufgerufen, wenn der User auf den Logout-Button in der Umfrage-Ansicht klickt|
 | http://localhost:8080/survey-admin   | Dies ist die Umfrage-Ansicht eines eingeloggten Users |
 | http://localhost:8080/questions-view | Dies ist die Fragen-Ansicht                                        |
 | http://localhost:8080/add-survey     | Dies ist die Umfrage-hinzufügen-Ansicht                            |
@@ -18,11 +19,13 @@
 | http://localhost:8080/question-save  | Über diese URL speichern wir die Daten einer bestehenden Frage oder erzeugen eine neue Frage |
 | http://localhost:8080/survey-save    | Über diese URL speichern wir die Daten einer bestehenden Umfrage oder erzeugen eine neue Umfrage |
 | http://localhost:8080/save-registration | Über diese URL werden die Daten aus dem RegisterForm in die Datenbank geschrieben. Darüber hinaus passiert hier Error Handling|
+| http://localhost:8080/save-user-settings | Über diese URL können User ihre Konto-Einstellungen bearbeiten. Die Daten werden in der Datenbank aktualisiert. Darüber hinaus wird hier auch für Error Handling gesorgt, wenn eine neu eingetippte E-Mail bereits registriert ist, wenn das alte Passwort nicht mit dem in der Datenbank übereinstimmt und wenn die beiden neu eingetippten Passwörter nicht übereinstimmen.
 | http://localhost:8080/button-question-handler | Über diese URL behandeln wir das Klicken verschiedener Buttons in der Fragen-Ansicht |
 | http://localhost:8080/button-survey-handler | Über diese URL behandeln wir das Klicken verschiedener Buttons in der Umfrage-Ansicht |
+| http://localhost:8080/user-actions | Über diese URL behandeln wir das Klicken verschiedener Buttons im Header der Umfrage-Ansicht (Logout oder Konto-Einstellungen) |
 | http://localhost:8080/error | Dies ist die individualisierte Error-Page |
 
-Hinweis: Die ersten fünf URLs erzeugen eine sichtbare Ansicht, die Handler-URLs und /survey-save sowie /question-save sind nur zum Ausführen verschiedener Aktionen. /error ist die URL der Error-Page.
+Hinweis: Einige URLs erzeugen eine sichtbare Ansicht, die Handler-URLs sowie auch /user-actions und /survey-save sowie /question-save und weitere sind nur zum Ausführen verschiedener Aktionen wie das Speichern oder Aktualisieren von Daten in der Datenbank. /error ist die URL der Error-Page.
 
 ### Anmeldedaten für die H2-Datenbank:
 + Das als URL angeben: jdbc:h2:mem:testdb
@@ -77,4 +80,4 @@ Die Interfaces im repository-Ordner definieren Operationen zum Abrufen, Speicher
 | JasyptConfig |  Dies ist eine Konfigurationsklasse für die Encryption mit Jasypt.|
 | WebSecurityConfig | Diese Klasse definiert die Sicherheitskonfiguration der Anwendung. Die Methode securityFilterChain() konfiguriert dabei Sicherheitsregeln und Filterketten. Es wird festgelegt, welche URLs öffentlich zugänglich sind, welche eine Authentification erfordern und wie Login- und Logout-Prozess aussehen|
 
-SurveyView, QuestionView, SingleQuestionView, QuestionForm, ParticipantSurveyView, LoginForm, RegisterForm und SurveyForm sind selbsterklärend. Die @Data-Annotation generiert automatisch Getter, Setter, hashCode, equals und toString-Methoden.
+SurveyView, QuestionView, SingleQuestionView, QuestionForm, ParticipantSurveyView, LoginForm, RegisterForm, UserSettingsForm und SurveyForm sind selbsterklärend. Die @Data-Annotation generiert automatisch Getter, Setter, hashCode, equals und toString-Methoden.
