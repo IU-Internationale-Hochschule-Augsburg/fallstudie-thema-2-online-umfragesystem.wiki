@@ -7,7 +7,7 @@
 
 | URL                                  | Beschreibung des Screens                                           |
 |--------------------------------------|--------------------------------------------------------------------|
-| http://localhost:8080/participant-view | Dies ist die (bisher noch) statische Fragebogen-Seite der Umfrageteilnehmer. |
+| http://localhost:8080/participant-view | Dies ist die dynamische Fragebogen-Seite für die Umfrageteilnehmer. Über diese können sie sich durch den ganzen Umfragebogen klicken.|
 | http://localhost:8080/login | Dies ist die Login-Page. Die aktuelle **Startseite des MVPs**. Über diesen Screen loggt sich ein bestehender Nutzer ein |
 | http://localhost:8080/register | Dies ist die Registrieren-Page. Dort legt ein Nutzer einen neuen User an |
 | http://localhost:8080/logout | Dies ist die URL für das Ausloggen des Users. Diese wird aufgerufen, wenn der User auf den Logout-Button in der Umfrage-Ansicht klickt|
