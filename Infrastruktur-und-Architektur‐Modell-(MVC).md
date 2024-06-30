@@ -1,6 +1,6 @@
 ### Infrastruktur- und Architektur-Übersicht
 Infrastruktur und Abbildung der Model-View-Controller-Architektur:
-![Infrastruktur](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/7dc36199-4d94-4a4e-b007-dfb503b8930a)
+![Architekturmodell](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/69def030-969d-4bbd-9589-f272df4f3c8d)
 
 Mit diesem Markdown möchten wir einen kleinen Überblick über unsere Infrastruktur und das Zusammenspiel der einzelnen 
 Komponenten geben.
