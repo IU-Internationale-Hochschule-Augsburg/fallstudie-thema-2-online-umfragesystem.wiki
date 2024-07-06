@@ -24,7 +24,7 @@ Anmeldedaten aus der .yaml-Datei anmelden kann. Dort kann man auch eigene kleine
 Struktur der Datenbank selbst anschauen.
 
 Der Java-Code lässt sich über eine IDE wie beispielsweise IntelliJ ausführen, indem man das Programm mit Gradle baut, dann auf Run klickt und dann
-http://localhost:8080/umfrage im Browser aufruft. Dort kann man dann ebenfalls wie in Python eine Eingabe tätigen. Zum Login der H2-Datenbank kommt man über folgenden Link: http://localhost:8080/h2-console.
+http://localhost:8080/login im Browser aufruft. Dort kann man dann ebenfalls wie in Python eine Eingabe tätigen. Zum Login der H2-Datenbank kommt man über folgenden Link: http://localhost:8080/h2-console.
 Wichtig ist, dass man folgende URL angibt: jdbc:h2:mem:testdb und sich die Anmeldedaten aus der .yaml-Datei holt.
 
 Viel Spaß beim Ausprobieren ☺!
