@@ -28,4 +28,5 @@ http://localhost:8080/login im Browser aufruft. Dort kann man dann ebenfalls wie
 Wichtig ist, dass man folgende URL angibt: jdbc:h2:mem:testdb und sich die Anmeldedaten aus der .yaml-Datei holt.
 
 Viel Spaß beim Ausprobieren ☺!
+
 **Hinweis: die H2-Datenbank ist inzwischen veraltet, wir nutzen jetzt die cloud-basierte PostgreSQL-Datenbank**
