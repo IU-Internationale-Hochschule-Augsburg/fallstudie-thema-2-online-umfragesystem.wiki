@@ -54,3 +54,6 @@
 
 ### 19. Meeting:
 25. Juni 2024 - Dauer: 1Std. 40Min. 24Sek.
+
+### 20. Meeting:
+06. Juli 2024 - Dauer: 3Std. 38Min. 12Sek.
