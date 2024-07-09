@@ -17,8 +17,9 @@
 **Implementierungen**
 * [Technologietest](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Fazit-des-Technologietests-und-Ausf%C3%BChren-des-Programmcodes)
 * [Implementierung des MVPs](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Fazit-der-Implementierung-des-MVPs)
-* [Qualitätssicherung & Testing](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Qualit%C3%A4tssicherung-&-Testing)
+* [Qualitätssicherung & statische Codeanalyse](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Qualit%C3%A4tssicherung-&-Testing)
 * [Testing](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/T-E-S-T-I-N-G)
+* [JUnit Testing](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/J-Unit-Test-%E2%80%90-Survey-Master-%E2%80%90-DONE)
 * [Grenzen und Einschränkungen](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/wiki/Grenzen-und-Einschr%C3%A4nkungen)
 
 **Sprints, Reviews & Retrospective**
