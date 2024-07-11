@@ -4,7 +4,7 @@
 komplizierter.**
 
 ### Vorläufige, aktuelle Version des Datenbankschemas
-![2024-05-23 Entity-Relationship-Modell-Onlineumfrage](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/2ce88358-5af1-4bca-864b-bf19efa658d2)
+![2024-07-11 Entity-Relationship-Modell-Onlineumfrage drawio](https://github.com/IU-Internationale-Hochschule-Augsburg/fallstudie-thema-2-online-umfragesystem/assets/166111939/605942f3-9965-41b8-84a4-26fbc8ba9d7f)
 
 
 Feststellung am 24.04.2024: "USER" scheint in der Datenbank ein reservierter Begriff zu sein. Zur Klarstellung wurde die Tabelle in SURVEY_USER umbenannt.
@@ -66,11 +66,12 @@ nicht alles ins kleinste Detail planen, lieber fangen wir einfach Mal an und pro
 
 **Erklärung:**
 
-+ Ein User kann an mehreren Umfragen teilnehmen (1:n)
++ Ein User kann als Admin mehrere Umfragen erstellen (1:n)
++ Ein User kann als Umfrageteilnehmer an mehreren Umfragen teilnehmen (1:n)
 + Eine Umfrage kann mehrere Fragen haben (1:n)
 + Eine Frage kann mehrere Antworten haben (1:n)
-+ Ein User kann mehrere Fragen beantworten (1:n)
-+ Eine Antwort wird von einem User gegeben (n:1) => wichtig hierfür ist die User-ID in der Antwort-Tabelle
++ Ein User kann mehrere Antworten abgeben (1:n)
+=> User-ID wird in der Tabelle "Answer" gespeichert
 
 Die Idee für die Frage und Antwort-Tabelle ist, dass wir in der Fragetabelle alle Antwortoptionen und in der Antworttabelle alle
 tatsächlichen Antworten durch den User speichern.
